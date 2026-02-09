@@ -1,7 +1,7 @@
 # Welcome to the iosrepo wiki!
 Our guide for sideloading, jailbreaking, and more on your `iDevice`
 
-Now explore the page.
+> This page is under beta. Plus this wiki just started so don't complain about it.
 
 > [!Warning]
 > These tools might brick your idevice. Always make a backup before doing so.
