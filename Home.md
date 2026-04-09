@@ -1,5 +1,5 @@
 # Welcome to the iosrepo wiki!
-Our guide for sideloading, jailbreaking, and more on your `iDevice`
+Our guide for sideloading, jailbreaking, and more on your `iDevice` from stock to jailbroken
 
 > This page is under beta. Plus this wiki just started so don't complain about it.
 
