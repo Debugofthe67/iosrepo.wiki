@@ -4,7 +4,14 @@ Our guide for sideloading, jailbreaking, and more on your `iDevice` from stock t
 > This page is under beta. Plus this wiki just started so don't complain about it.
 
 > [!Warning]
-> These tools might brick your idevice. Always make a backup before doing so.
+> ⚠️ Important Disclaimer
+> By proceeding with any guides on this site, you acknowledge and agree to the following:
+> Risk of Damage: Modifying your device's software (including jailbreaking, SEP modding, hacktivation, or installing macOS on non-Apple hardware) carries inherent risks. This may include "bootloops," data loss, or permanent hardware failure ("bricking").
+> No Warranty: All information and software provided here are offered "as-is" without any warranty of any kind. The authors and contributors of this guide are not responsible for any damage to your device or loss of data.
+> Voiding Warranties: These processes typically void your manufacturer's warranty. Apple or other hardware vendors may refuse service on a modified device.
+> Unauthorized Software: The use of unauthorized or third-party software may compromise your device's security and privacy. We do not condone or provide support for software piracy.
+> User Responsibility: You are performing these modifications at your own risk. It is your responsibility to back up your data before attempting any steps outlined in these guides.
+> If you are uncomfortable with these risks, do not proceed.
 
 > [!NOTE]
 > I'm not responsible for any damage or crashes on your `iDevice`.
